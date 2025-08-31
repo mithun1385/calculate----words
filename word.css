@@ -1,0 +1,36 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+}
+
+.box {
+  width: 500px;
+  height: 500px;
+  background-color: rgb(35, 31, 31);
+  border-radius: 10px;
+
+}
+.content{
+text-align: center;
+}
+textarea{
+    height: 300px;
+    width: 300px;
+  background-color: white;
+}
+button{
+   position: relative;
+   left: 12rem;
+   background-color: aqua;
+}
+textarea:active{
+    border: none;
+    
+}
+.result{
+    text-align: center;
+    color: white;
+}
